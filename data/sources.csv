@@ -1,0 +1,17 @@
+id,title,url,evidence
+S01,Ethereum primary records and finalized balances,https://ethereum-rpc.publicnode.com,raw/tx.json;raw/receipt.json;raw/close_head.json;raw/*_end_*.json
+S02,Independent Ethereum state and trace checks,https://eth.drpc.org,raw/core_trace_drpc.json;raw/*_code_drpc.json;raw/b_open_alt.json
+S03,Explorer references and scoped funding call,https://eth.blockscout.com/tx/0x0c873e402a88661ab7a630fab18dd6ee41a6de53894737984898dfdac9cc4a22,sources/funding-call.json;data/transactions.csv
+S04,Coinbase historical ETH-USD minute candle,https://api.exchange.coinbase.com/products/ETH-USD/candles?start=2026-12-08T15%3A29%3A00Z&end=2026-12-08T15%3A31%3A00Z&granularity=60,raw/price.json
+S05,NEAR Intents 1Click order,https://1click.chaindefuser.com/v0/status?depositAddress=0x1dAE126B9571b5ABaE8CA3d82DCdde8Fc82050E4,sources/order-status.json
+S06,NEAR archival receipts and blocks,https://archival-rpc.mainnet.near.org,sources/near_tx_*.json;data/near_transactions.csv
+S07,Ethereum USDC receipts and token decimals,https://etherscan.io/token/0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,raw/paid_rc.json;raw/usdc_rc.json;raw/d_send_rc.json;raw/usdc_decimals.json
+S08,DefiLlama pre-event Bitget adapter,https://github.com/DefiLlama/DefiLlama-Adapters/blob/c21ae75efefe2c47605dfa2d46c050ecb28927f0/projects/bitget/index.js,sources/bitget-attribution.json
+S09,Bitget guidance for users and authorized authorities,https://www.bitget.com/support/articles/12560603800342,sources/official-guidance.json
+S10,Circle stablecoin blocklisting guidance,https://help.circle.com/support/en/understand-circle-s-stablecoin-blocklisting-process?id=support_article_view&sysparm_article=KB0011513,sources/official-guidance.json
+S11,"Reported incident, independently unresolved",,sources/reported-incident.txt
+S12,Canonical USDC postings and pinned balance reconciliation,https://mainnet.gateway.tenderly.co,data/pool_postings.csv;raw/f_pre_usdc_drpc.json;raw/f_end_usdc.json;calculations.json
+S13,Historical D-to-Bitget-listed address links,https://etherscan.io/address/0x1AB4973a48dc892Cd9971ECE8e01DcC7688f8F23,sources/history.json
+S14,Bitget published reserve verification documentation,https://www.bitget.com/promotion/proof-of-reserves,sources/bitget-attribution.json
+S15,Excluded third-party token events,https://eth.blockscout.com/address/0x4027b978684c278eb3ae1ae491ed4e1523764a90,sources/excluded-token-events.json
+S16,NEAR Intents service reference,https://near-intents.org/,sources/official-guidance.json

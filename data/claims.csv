@@ -1,0 +1,14 @@
+id,classification,statement,sources
+C01,CONFIRMED,"Successful direct transfer of 1.78268929 ETH A to B, no calldata, receipt logs, or subcalls. Signed type-2 envelope recovered to A.",S01;S02;S03
+C02,CONFIRMED,"Coinbase Exchange ETH-USD minute-candle benchmark produces USD 2,521.60. Explorer rate yields USD 2,546.71 as a sensitivity estimate.",S03;S04
+C03,CONFIRMED,B deposited 1.777 ETH to order C. Its case input is bounded by 1.776997142860204 to 1.777 ETH.,S01;S02;S05
+C04,CONFIRMED,"1Click record and Ethereum/NEAR receipts connect the deposit to a 2,659.972350 USDC Ethereum settlement at B.",S01;S05;S06;S07
+C05,CONFIRMED,"B sent 2,659.870000 USDC via D to F. B holds 0.102350 USDC from the payout and D holds no USDC at cutoff.",S01;S03;S07
+C06,SUPPORTED,F is attributed to Bitget using a pre-event address list and associated activity. Crediting to a customer account remains unresolved.,S03;S07;S08;S12;S13
+C07,CONFIRMED,"F commingling permits 0 to 2,659.870000 USDC from the specific payout to be present at cutoff without assigning later outputs.",S01;S12
+C08,CONFIRMED,Remaining native ETH moved from B via D to F. B has zero ETH. The transfer into F contains a bounded case portion.,S01;S02;S03
+C09,SUPPORTED,A received 1.78274305 ETH by an internal transfer from an explorer-labelled Coinbase gateway before the seed.,S01;S03
+C10,CONFIRMED,D historically sent ETH six times and 340.900000 USDC once to Bitget-listed H in observed history.,S03;S08;S13
+C11,CONFIRMED,Four later events use three other token contracts and third-party signers. They do not move real ETH or canonical USDC from B.,S07;S15
+C12,UNRESOLVED,"The reported incident, consent, identities, beneficiary ledger and recoverability remain unresolved.",S01;S09;S10;S11;S12
+C13,CONFIRMED,Circle publishes limited blocklisting criteria. Bitget publishes an authorized law-enforcement request route.,S09;S10

@@ -1,0 +1,5 @@
+id,network,hash,block,utc,signer,receiver
+NEAR-01,NEAR Mainnet,8c5DUzCv3PNgcakGjYfkWoBPKs5hv9jP8Gu8PNyg5pJL,228288008,2026-12-09 17:06:25 UTC,bridge-mng.near,omft.near
+NEAR-02,NEAR Mainnet,27Jr8A9Acx5xcuWkksnAGwr5FbPoG25XbrrCsBc11nsx,228288022,2026-12-09 17:06:34 UTC,intents.near,intents.near
+NEAR-03,NEAR Mainnet,BPLgFCXSGirM2sT13qJgw2k87Ziuhv7vJetn2Z7Z2hHS,228288042,2026-12-09 17:06:47 UTC,intents.near,intents.near
+NEAR-04,NEAR Mainnet,7SAjYeFvcMNWbNPz8TXQWsouEccwJDNptNraM4ZE6Cup,228288047,2026-12-09 17:06:49 UTC,intents.near,intents.near

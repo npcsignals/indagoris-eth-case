@@ -1,0 +1,11 @@
+id,transaction_id,asset,decimals,sender,recipient,amount_raw,note
+L01,TX-00,ETH,18,G,A,1782743050000000000,Upstream context
+L02,TX-01,ETH,18,A,B,1782689290000000000,Seed principal
+L03,TX-02,ETH,18,B,C,1777000000000000000,"Input, bounded attribution"
+L04,TX-04,ETH,18,C,E,1777000000000000000,Service sweep of same order input
+L05,TX-05,USDC,6,E,B,2659972350,Conversion payout
+L06,TX-06,USDC,6,B,D,2659870000,Same payout leg
+L07,TX-07,USDC,6,D,F,2659870000,Service boundary
+L08,CUT,USDC,6,B,B,102350,Unspent order output
+L09,TX-08,ETH,18,B,D,5584383616166240,Residual ETH
+L10,TX-09,ETH,18,D,F,5567185197000000,Mixed ETH residual reaches service boundary
